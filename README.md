@@ -1,13 +1,13 @@
-# Mazen Elharmeel — Portfolio
+# Mazen Elharmeel — Forward Deployed Engineering Portfolio
 
-A static personal portfolio. Open `index.html` directly in a browser; there is no build or install step.
+A static portfolio focused on Forward Deployed Engineering: translating operational problems into working software through discovery, prototyping, integration, and deployment. Open `index.html` directly in a browser; there is no build or install step.
 
 ## Files
 
-- `index.html` — portfolio content and project links.
+- `index.html` — FDE positioning, selected project builds, and contact links.
 - `css/style.css` — visual system, responsive layouts, and motion styling, including the project-card screenshot-to-source reveal on hover or keyboard focus.
 - `js/main.js` — scroll reveal, theme switch, and Arabic/English language switch.
-- `js/translations.js` — Arabic translations.
+- `js/translations.js` — Arabic translations for the FDE-focused portfolio.
 - `assets/projects/` — project screenshots and artwork used in the work gallery.
 - `distill-demo.html` — separate interactive AI-readability design concept.
 - `assets/fonts/` — self-hosted fonts shared by the portfolio and Distill concept page.

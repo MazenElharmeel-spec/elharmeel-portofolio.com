@@ -2,6 +2,8 @@
 
 The gallery assets come from public project repositories owned by `MazenElharmeel-spec`. Dashboard captures are labeled as screenshots; character art and the Movies Village catalog composition are labeled as artwork/previews.
 
+The Northstar Kubernetes portfolio card uses an authored CSS illustration of a rollout dashboard. It is a visual concept, not a screenshot of live monitoring data.
+
 - `flowstate-overview.png` — [Flowstate README screenshot](https://github.com/MazenElharmeel-spec/flowstate-multi-agent-workflow-platform/blob/main/docs/screenshots/overview.png)
 - `flowstate-approval.png` — [Flowstate approvals screenshot](https://github.com/MazenElharmeel-spec/flowstate-multi-agent-workflow-platform/blob/main/docs/screenshots/approval-review.png)
 - `atlas-dashboard.png` — [Atlas dashboard screenshot](https://github.com/MazenElharmeel-spec/enterprise-rag-knowledge-assistant/blob/main/docs/screenshots/dashboard.png)
