@@ -125,7 +125,7 @@ const TRANSLATIONS_AR = {
   'about.title': 'قريب من المستخدمين.<br>مسؤول عن التسليم.',
   'about.text': 'أسعى إلى أدوار مهندس النشر الميداني، حيث أعمل مع المستخدمين وخبراء المجال لتحويل الاحتياجات غير الواضحة إلى حل أولي قابل للاستخدام، ثم أتابع التكامل والتقييم والنشر والتسليم. تشمل مشاريعي تدفقات عمل للذكاء الاصطناعي والبحث المراعي للصلاحيات وأدوات الجودة وتشغيل Kubernetes.',
   'about.education.label': 'التعليم',
-  'about.education.value': 'بكالوريوس تكنولوجيا المعلومات',
+  'about.education.value': 'بكالوريوس علوم الحاسب وتكنولوجيا المعلومات',
   'about.education.note': 'جيد جدًا مع مرتبة الشرف · ٢٠٢٦',
   'about.location.label': 'الموقع',
   'about.location.value': 'مصر · عن بُعد حول العالم',
@@ -155,7 +155,7 @@ const TRANSLATIONS_AR = {
   // Toolbox
   'stack.label': '٠٤ — أدوات التسليم',
   'stack.title': 'أدوات تصل بين المنتج والنشر',
-  'stack.credentials': 'بكالوريوس تكنولوجيا المعلومات، ٢٠٢٦ — جيد جدًا مع مرتبة الشرف · Huawei HCIA-AI · Microsoft SC-900',
+  'stack.credentials': 'بكالوريوس علوم الحاسب وتكنولوجيا المعلومات، ٢٠٢٦ — جيد جدًا مع مرتبة الشرف · Huawei HCIA-AI · Microsoft SC-900',
 
   // Contact
   'contact.label': '٠٥ — التواصل',
