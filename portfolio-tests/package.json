@@ -1,0 +1,11 @@
+{
+  "name": "portfolio-browser-tests",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "report": "playwright show-report"
+  },
+  "dependencies": {
+    "@playwright/test": "^1.66.1"
+  }
+}
